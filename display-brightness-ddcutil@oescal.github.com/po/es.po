@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-display-brightness-ddcutil\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-21 12:37+0200\n"
+"POT-Creation-Date: 2026-10-20 13:56+0100\n"
 "PO-Revision-Date: 2023-11-26 12:05+0100\n"
 "Last-Translator: Óscar Fernández Díaz <oscfdezdz@tuta.io>\n"
 "Language-Team: Spanish\n"
@@ -18,169 +18,169 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
 "X-Generator: Gtranslator 45.3\n"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:6
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:6
 msgid "General"
 msgstr "General"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:9
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:9
 msgid "Enable \"All\" Slider"
 msgstr "Activar el deslizador para \"Todos\""
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:14
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:14
 #, fuzzy
 msgid "Enable \"Internal\" Slider"
 msgstr "Activar el deslizador para \"Todos\""
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:19
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:19
 msgid "Use Only \"All\" Slider"
 msgstr "Usar solo el deslizador \"Todos\""
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:26
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:26
 msgid "Show Value Label"
 msgstr "Mostrar la etiqueta del valor"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:31
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:31
 msgid "Show Display Name"
 msgstr "Mostrar nombre de la pantalla"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:36
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:36
 msgid "Show OSD"
 msgstr "Mostrar OSD"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:41
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:41
 msgid "Button Location"
 msgstr "Ubicación del botón"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:48
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:48
 msgid "Use Quick Settings Sub Menu"
 msgstr ""
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:53
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:53
 msgid "Hide System Indicator"
 msgstr "Ocultar el indicador del sistema"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:58
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:58
 msgid "Position in System Indicator"
 msgstr "Posición en el indicador del sistema"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:66
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:66
 msgid "Position in System Menu"
 msgstr "Posición en el menú del sistema"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:76
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:76
 msgid "Keyboard Shortcuts"
 msgstr "Atajos del teclado"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:79
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:79
 msgid "Increase Brightness"
 msgstr "Aumentar brillo"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:89
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:89
 msgid "Decrease Brightness"
 msgstr "Reducir brillo"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:99
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:99
 msgid "Step Change %"
 msgstr "Porcentaje de variación"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:109
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:109
 msgid "Advanced Settings"
 msgstr "Configuración avanzada"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:112
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:112
 msgid "`ddcutil` Binary Path"
 msgstr "Ruta del binario de `ddcutil`"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:118
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:118
 msgid "`ddcutil` Additional Arguments for Setting Brightness"
 msgstr "Argumentos adicionales de `ddcutil` para cambiar el brillo"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:124
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:124
 msgid "`ddcutil` Arguments for All Commands"
 msgstr "Argumentos de `ddcutil` para todos los comandos"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:130
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:130
 msgid "`ddcutil` Sleep Multiplier ms"
 msgstr "Multiplicador de espera ms de `ddcutil`"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:138
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:138
 msgid "VCP codes in use"
 msgstr ""
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:143
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:143
 #, fuzzy
 msgid "Brightness"
 msgstr "Aumentar brillo"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:149
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:149
 msgid "White Backlight"
 msgstr ""
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:156
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:156
 msgid "Allow Zero Brightness"
 msgstr "Permitir brillo cero"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:161
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:161
 msgid "Disable Display State Check"
 msgstr "Desactivar la comprobación del estado de la pantalla"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:162
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:162
 msgid ""
 "Disables the check for the display power state before changing brightness, "
 "might help in detecting more displays"
 msgstr ""
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:167
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:167
 msgid "Verbose debugging"
 msgstr "Depuración detallada"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:175
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:175
 msgid "Top Bar"
 msgstr "Barra superior"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/prefs.ui:176
+#: display-brightness-ddcutil@oescal.github.com/ui/prefs.ui:176
 msgid "System Menu"
 msgstr "Menú del sistema"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/shortcut.ui:11
+#: display-brightness-ddcutil@oescal.github.com/ui/shortcut.ui:11
 msgid "Set Shortcut…"
 msgstr "Establecer atajo…"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/shortcut.ui:65
+#: display-brightness-ddcutil@oescal.github.com/ui/shortcut.ui:65
 msgid "Add Custom Shortcut"
 msgstr "Añadir un atajo personalizado"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/shortcut.ui:82
-#: display-brightness-ddcutil@themightydeity.github.com/shortcut.js:36
+#: display-brightness-ddcutil@oescal.github.com/ui/shortcut.ui:82
+#: display-brightness-ddcutil@oescal.github.com/shortcut.js:36
 msgid "Enter the new shortcut"
 msgstr "Introduzca el atajo nuevo"
 
-#: display-brightness-ddcutil@themightydeity.github.com/ui/shortcut.ui:93
+#: display-brightness-ddcutil@oescal.github.com/ui/shortcut.ui:93
 msgid "Press Esc to cancel the keyboard shortcut."
 msgstr "Pulse Esc para cancelar el atajo del teclado."
 
-#: display-brightness-ddcutil@themightydeity.github.com/extension.js:118
+#: display-brightness-ddcutil@oescal.github.com/extension.js:123
 msgid "Initializing"
 msgstr "Inicializando"
 
-#: display-brightness-ddcutil@themightydeity.github.com/extension.js:289
+#: display-brightness-ddcutil@oescal.github.com/extension.js:306
 msgid "Settings"
 msgstr "Configuración"
 
-#: display-brightness-ddcutil@themightydeity.github.com/extension.js:298
+#: display-brightness-ddcutil@oescal.github.com/extension.js:315
 msgid "Reload"
 msgstr "Recargar"
 
-#: display-brightness-ddcutil@themightydeity.github.com/extension.js:315
-#: display-brightness-ddcutil@themightydeity.github.com/extension.js:319
+#: display-brightness-ddcutil@oescal.github.com/extension.js:332
+#: display-brightness-ddcutil@oescal.github.com/extension.js:336
 msgid "All"
 msgstr "Todos"
 
-#: display-brightness-ddcutil@themightydeity.github.com/extension.js:588
+#: display-brightness-ddcutil@oescal.github.com/extension.js:616
 msgid "Internal"
 msgstr ""
 
-#: display-brightness-ddcutil@themightydeity.github.com/shortcut.js:76
+#: display-brightness-ddcutil@oescal.github.com/shortcut.js:76
 msgid "Reserved or invalid binding"
 msgstr "Asignación reservada o no válida"
 
